@@ -1,0 +1,82 @@
+.body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: #fdf5e6;
+    color: #919191;
+    padding: 20px;
+}
+.container {
+    width: 50%;
+    height: 550%;
+    background-color: #fdf5e6;
+    border: 2px solid #8b4513;
+    border-radius: 8px;
+    margin: 20px auto;
+    padding: 20px;
+    overflow: auto;
+}
+.menu-container {
+    width: 50%;
+    height: 550%;
+    background-color: white;
+    border: 2px solid #8b4513;
+    border-radius: 8px;
+    margin: 20px auto;
+    padding: 20px;
+    overflow: auto;
+}
+.judul-utama, .sub-judul, .Kategori {
+    color: #8b4513;
+    text-align: center;
+}
+h1.judul-utama {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+h4.sub-judul {
+    margin-top: 0; 
+    font-weight: normal;
+}
+
+.garis-pembatas {
+    width: 90%; 
+    border: 1px solid #8b4513; 
+    color: #8b4513;
+}
+
+
+.menu-table {
+    width: 90%;
+    margin: 0 auto 20px auto;
+    border-collapse: collapse;
+}
+
+.nama-menu {
+    white-space: nowrap;
+    text-align: left;
+    font-weight: bold;
+}
+
+.harga-menu {
+    white-space: nowrap;
+    text-align: right;
+    font-weight: bold;
+}
+.titik {
+    width: 100%;
+    border-bottom: 1px dotted #8b4513;
+}
+.deskripsi-menu {
+    padding-top: 8px; 
+    padding-bottom: 15px; 
+    font-style: italic; 
+    color: #919191;
+}
+
+.footer-text {
+    font-size: 20px; 
+    text-align: center; 
+    font-weight: bold; 
+    color: #000000; 
+    margin-top: 30px;
+}
